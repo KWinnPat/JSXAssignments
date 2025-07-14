@@ -1,41 +1,28 @@
-// How can unary operators such as increment (++) and decrement (--) be effectively used in loops to manipulate variables within the iteration process?
+// Declare a function named calculateArea that takes two parameters, length and width, and returns the area of a rectangle. Call the function with values 8 and 5 and log the result to the console.
 
-// Keeps iteration clean and simple, allowing for straightforward variable manipulation without complexity.
-
-// Compare and contrast the usage of the for, for-of, and for-in loops in JavaScript, highlighting their specific applications and scenarios where each loop type is most suitable.
-
-//for: anything with numbers
-//for-of: iterable objects (arrays, strings, etc.)
-//for-in: for object literals (dictionaries)
-
-// Create a for loop to log all even numbers between 1 and 20 (inclusive) to the console. Make use of the increment (++) and modulo (%) operators to identify even numbers.
-
-for (let i = 1; i <= 20; i++) {
-  if (i % 2 === 0) {
-    console.log(i);
-  }
+function calculateArea(length, width) {
+  return length * width;
 }
+console.log(calculateArea(8, 5));
 
-// Use a for-of loop to iterate over each character in a string and check if it is a vowel (consider both uppercase and lowercase). Log the total count of vowels to the console.
+// Write a function called greetUser that takes a parameter name and defaults to the string "User" if no value is provided. The function should return a greeting message. Call the function with and without providing a name and log the results.
 
-const str = "Hello World!";
-let vowelCount = 0;
-for (const char of str) {
-  if ("aeiouAEIOU".includes(char)) {
-    vowelCount++;
-  }
+function greetUser(name = "User") {
+  return `Hello, ${name}!`;
 }
-console.log(`Total vowels: ${vowelCount}`);
+console.log(greetUser("Alice"));
+console.log(greetUser());
 
-// Log all the key-value pairs of an object literal to the console using a for-in loop. Create an object with at least five properties, and use the loop to log each property's key and value.
+// Declare a function expression using the arrow function syntax. The function should take two parameters, base and exponent, and return the result of raising the base to the power of the exponent. Call the function with values 2 and 3 and log the result.
 
-const obj = {
-  name: "Alice",
-  age: 30,
-  occupation: "Engineer",
-  city: "New York",
-  country: "USA",
+const power = (base, exponent) => {
+  return Math.pow(base, exponent);
 };
-for (const key in obj) {
-  console.log(`${key}: ${obj[key]}`);
-}
+console.log(power(2, 3));
+
+// Create an anonymous function expression that calculates the square of a given number. Assign this function expression to a variable called square. Use the square function to calculate the square of 9 and log the result.
+
+const square = function (num) {
+  return num * num;
+};
+console.log(square(9));
