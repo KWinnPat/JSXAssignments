@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css"
+      integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./styles/styles.css" />
+  </head>
+  <body>
+    <div class="title">
+      <h1>Rock! Paper! Scissors!</h1>
+      <p class="subtitle">A classic game of chance!</p>
+    </div>
+    <div class="game-container">
+      <div class="play-screen">
+        <div class="player-turn">
+          <div class="p1-turn">
+            <h3>Player 1's Turn</h3>
+          </div>
+          <div class="p2-turn hidden">
+            <h3>Player 2's Turn</h3>
+          </div>
+        </div>
+        <div class="choice-buttons">
+          <button class="rock" onclick="getPlayerInput('rock', playerTurn)">
+            <i class="fa-regular fa-hand-back-fist"></i>
+          </button>
+          <button class="paper" onclick="getPlayerInput('paper', playerTurn)">
+            <i class="fa-regular fa-hand"></i>
+          </button>
+          <button
+            class="scissors"
+            onclick="getPlayerInput('scissors', playerTurn)"
+          >
+            <i class="fa-regular fa-hand-scissors"></i>
+          </button>
+        </div>
+      </div>
+      <div class="result-screen hidden">
+        <div class="p1-victory hidden">
+          <h3>Player 1 Wins!</h3>
+        </div>
+        <div class="p2-victory hidden">
+          <h3>Player 2 Wins!</h3>
+        </div>
+        <div class="draw hidden">
+          <h3>It's a Draw!</h3>
+        </div>
+        <div class="graphics">
+          <div class="p1-graphic">
+            <div class="p1-rock hidden">
+              <i class="fa-regular fa-hand-back-fist"></i>
+            </div>
+            <div class="p1-paper hidden">
+              <i class="fa-regular fa-hand"></i>
+            </div>
+            <div class="p1-scissors hidden">
+              <i class="fa-regular fa-hand-scissors"></i>
+            </div>
+          </div>
+          <div class="p2-graphic">
+            <div class="p2-rock hidden">
+              <i class="fa-regular fa-hand-back-fist"></i>
+            </div>
+            <div class="p2-paper hidden">
+              <i class="fa-regular fa-hand"></i>
+            </div>
+            <div class="p2-scissors hidden">
+              <i class="fa-regular fa-hand-scissors"></i>
+            </div>
+          </div>
+        </div>
+        <div class="play-again">
+          <button class="play-again-button" onclick="resetGame()">
+            Play Again
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="./scripts/rps.js"></script>
+  </body>
+</html>
